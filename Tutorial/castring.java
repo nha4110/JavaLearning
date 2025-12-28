@@ -1,3 +1,4 @@
+package Tutorial;
 public class castring {
     public static void main(String[] args) {
         projectA();

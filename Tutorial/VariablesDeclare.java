@@ -1,3 +1,4 @@
+package Tutorial;
 public class VariablesDeclare {
     public static void main(String[] args) {
         first(args);
