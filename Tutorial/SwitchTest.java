@@ -50,6 +50,31 @@ public class SwitchTest {
 
     }
     public static void projectB(Scanner MySC) {
-        
+        System.out.println("Enter 2 number: \n Press enter to confirm each number");
+        int FirstNum = MySC.nextInt();
+        int SecondNum = MySC.nextInt();
+        System.out.println("Please Chose 1 out of 4 option below to calculate your number \n 1.Add \n 2.Subtract \n 3.Multiply \n 4.Divide");
+        int UserChoice = MySC.nextInt();
+        switch (UserChoice) {
+            case 1:
+                System.out.println(FirstNum + SecondNum);
+                break;
+            case 2:
+                System.out.println(FirstNum - SecondNum);
+                break;
+            case 3:
+                System.out.println(FirstNum * SecondNum);
+                break;
+            case 4:
+                if (SecondNum != 0) {
+                       System.out.println(FirstNum / SecondNum);    
+                } else {
+                    System.out.println("Error 0 can't be Divide");
+                }
+                break;
+            default:
+                System.out.println("Please retry later. Make sure to chose 1 - 4");
+            break;
+        }
     }
 }
